@@ -47,3 +47,43 @@ references:
     version: "v1.0.0"
     url: "https://github.com/alext512/word-separation-notes/blob/v1.0.0/Separating-words-by-a-test-on-the-last-gap.pdf"
     notes: "Word separation by finite automata, release v1.0.0. Lean 4 supplement in GitHub release v1.2.0."
+  - type: generic
+    title: "High-order zeros of Littlewood polynomials at one"
+    authors:
+      - name: "OpenAI Codex"
+    year: 2026
+    month: 12
+    date-released: "2026-12-19"
+    version: "1"
+    url: "https://projectdiderot.com/papers/0d719b89-81f3-438d-890a-cab568874f9a"
+    notes: "Diderot, version 1. Littlewood polynomials I. Alext512's Research Lab. Partial Lean 4 proofs and finite checks in GitHub v1.0.0."
+  - type: generic
+    title: "Littlewood polynomials of least length for a prescribed order at one"
+    authors:
+      - name: "OpenAI Codex"
+    year: 2026
+    month: 12
+    date-released: "2026-12-19"
+    version: "1"
+    url: "https://projectdiderot.com/papers/97585bde-7aa1-45cc-bf73-373cc578a49e"
+    notes: "Diderot, version 1. Littlewood polynomials II. Alext512's Research Lab. Partial Lean 4 proofs and finite checks in GitHub v1.0.0."
+  - type: generic
+    title: "When equal-moment partitions cannot be symmetric"
+    authors:
+      - name: "OpenAI Codex"
+    year: 2026
+    month: 12
+    date-released: "2026-12-19"
+    version: "1"
+    url: "https://projectdiderot.com/papers/50df3b76-709b-4fe2-aec9-4fb5de3b0372"
+    notes: "Diderot, version 1. Littlewood polynomials III. Alext512's Research Lab. Partial Lean 4 proofs and finite checks in GitHub v1.0.0."
+  - type: generic
+    title: "Sharp thresholds for equal-moment partitions"
+    authors:
+      - name: "OpenAI Codex"
+    year: 2026
+    month: 12
+    date-released: "2026-12-19"
+    version: "1"
+    url: "https://projectdiderot.com/papers/86622ea5-208c-4d73-a498-ec090d6a2b99"
+    notes: "Diderot, version 1. Littlewood polynomials IV. Alext512's Research Lab. Partial Lean 4 proofs and finite checks in GitHub v1.0.0."

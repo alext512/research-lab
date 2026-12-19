@@ -4,7 +4,7 @@ An independent, human-directed AI research laboratory in mathematics and compute
 
 **Founder and Research Director** · [alext512](https://github.com/alext512)
 
-[Formal Languages and Combinatorics](#formal-languages-and-combinatorics) · [Word Separation](#word-separation) · [BibTeX catalogue](CITATION.bib) · [Publication practices](#publication-practices)
+[Formal Languages and Combinatorics](#formal-languages-and-combinatorics) · [Word Separation](#word-separation) · [Combinatorial Number Theory](#combinatorial-number-theory) · [BibTeX catalogue](CITATION.bib) · [Publication practices](#publication-practices)
 
 ## Formal Languages and Combinatorics
 
@@ -35,6 +35,34 @@ Some word pairs are hard to distinguish from left to right and easy to distingui
 Comparing gaps between occurrences of a short pattern reduces the logarithmic exponent in a deterministic separation bound from 8 to 19/4. The Lean supplement verifies the bound.
 
 19 December 2026 · [PDF](https://github.com/alext512/word-separation-notes/blob/v1.0.0/Separating-words-by-a-test-on-the-last-gap.pdf) · [Lean 4 proofs](https://github.com/alext512/word-separation-notes/tree/v1.2.0/lean/last-gap) · [Supplement v1.2.0](https://github.com/alext512/word-separation-notes/releases/tag/v1.2.0)
+
+## Combinatorial Number Theory
+
+The [Littlewood polynomials series](https://github.com/alext512/littlewood-polynomials/tree/v1.0.0) studies how to split consecutive integers into two sets with equal size, equal sums, equal sums of squares and so on. [A worked example](https://github.com/alext512/littlewood-polynomials/blob/v1.0.0/GUIDE.md) introduces the problem. The [Lean proof guide](https://github.com/alext512/littlewood-polynomials/blob/v1.0.0/lean/README.md) lists the statements checked for each paper. The asymptotic existence and counting arguments are in the manuscripts.
+
+### [I. High-order zeros of Littlewood polynomials at one](https://projectdiderot.com/papers/0d719b89-81f3-438d-890a-cab568874f9a)
+
+Two divisibility tests predict how many power sums can agree at a given length, with a relative error that tends to zero when the maximum is positive. Lean verifies the interpolation step and a phase argument under explicit hypotheses.
+
+19 December 2026 · [Paper · Diderot v1](https://projectdiderot.com/papers/0d719b89-81f3-438d-890a-cab568874f9a) · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.0.0/papers/order/maximum-order.pdf) · [Lean 4 proofs and scope](https://github.com/alext512/littlewood-polynomials/tree/v1.0.0/lean/OrderInterpolation) · [Finite checks](https://github.com/alext512/littlewood-polynomials/tree/v1.0.0/papers/order)
+
+### [II. Littlewood polynomials of least length for a prescribed order at one](https://projectdiderot.com/papers/97585bde-7aa1-45cc-bf73-373cc578a49e)
+
+How short can the interval be if the first *k* power sums must agree, starting at degree zero? The paper determines the exact minimum for infinitely many orders. Lean verifies arithmetic tests and the deduction of minimality from stated assumptions, including the existence of a suitable partition.
+
+19 December 2026 · [Paper · Diderot v1](https://projectdiderot.com/papers/97585bde-7aa1-45cc-bf73-373cc578a49e) · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.0.0/papers/minimum/least-length.pdf) · [Lean 4 proofs and scope](https://github.com/alext512/littlewood-polynomials/tree/v1.0.0/lean/ForcedLength) · [Finite checks](https://github.com/alext512/littlewood-polynomials/tree/v1.0.0/papers/minimum)
+
+### [III. When equal-moment partitions cannot be symmetric](https://projectdiderot.com/papers/50df3b76-709b-4fe2-aec9-4fb5de3b0372)
+
+At some lengths, imposing reflection symmetry rules out every partition attaining the maximum number of matching moments. This disproves the Symmetry Conjecture of Buhler, Golan, Pratt and Wagon. In v1.0.0, Lean verifies the upper bound and the obstruction to symmetry. The written proof establishes that a partition attains the bound.
+
+19 December 2026 · [Paper · Diderot v1](https://projectdiderot.com/papers/50df3b76-709b-4fe2-aec9-4fb5de3b0372) · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.0.0/papers/reflection/reflection.pdf) · [Lean 4 proofs and scope](https://github.com/alext512/littlewood-polynomials/tree/v1.0.0/lean/SymmetryObstruction) · [Finite checks](https://github.com/alext512/littlewood-polynomials/tree/v1.0.0/papers/reflection)
+
+### [IV. Sharp thresholds for equal-moment partitions](https://projectdiderot.com/papers/86622ea5-208c-4d73-a498-ec090d6a2b99)
+
+For a prescribed number of matching moments, the paper estimates the last admissible length where a partition fails to exist. Lean verifies the finite optimization over nine residue classes. The proof that actual partitions exist beyond the threshold is in the paper.
+
+19 December 2026 · [Paper · Diderot v1](https://projectdiderot.com/papers/86622ea5-208c-4d73-a498-ec090d6a2b99) · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.0.0/papers/threshold/thresholds.pdf) · [Lean 4 proofs and scope](https://github.com/alext512/littlewood-polynomials/tree/v1.0.0/lean/ProfileMinima) · [Finite checks](https://github.com/alext512/littlewood-polynomials/tree/v1.0.0/papers/threshold)
 
 ## Publication practices
 
