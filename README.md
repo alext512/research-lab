@@ -4,15 +4,15 @@ An independent, human-directed AI research laboratory in mathematics and compute
 
 **Founder and Research Director** · [alext512](https://github.com/alext512)
 
-[Prize Lab](#prize-lab) · [Word Separation](#word-separation) · [BibTeX catalogue](CITATION.bib) · [Publication practices](#publication-practices)
+[Formal Languages and Combinatorics](#formal-languages-and-combinatorics) · [Word Separation](#word-separation) · [BibTeX catalogue](CITATION.bib) · [Publication practices](#publication-practices)
 
-## Prize Lab
+## Formal Languages and Combinatorics
 
-### [Primitive words at every fixed separator count](https://projectdiderot.com/papers/1b783710-fbed-40db-b7dd-c597d138392a)
+### [Primitive words at every fixed separator count](https://projectdiderot.com/papers/83a4d7f7-a099-4a68-acd7-47d37873566b)
 
 For each positive integer *n*, the paper gives a context-free grammar for primitive binary words that begin with A and contain exactly *n* copies of A. The construction also gives a grammar for a more general problem on signed lists.
 
-19 December 2026 · [Paper · Diderot v1](https://projectdiderot.com/papers/1b783710-fbed-40db-b7dd-c597d138392a) · [PDF](https://github.com/alext512/primitive-words-fixed-count/blob/b408ecf9c8c856cd709041ce82d9e68776c70bbd/paper/primitive-words-fixed-count.pdf) · [Lean 4 proofs and verification](https://github.com/alext512/primitive-words-fixed-count/tree/b408ecf9c8c856cd709041ce82d9e68776c70bbd/lean) · [Repository](https://github.com/alext512/primitive-words-fixed-count)
+19 December 2026 · [Paper · Diderot v2](https://projectdiderot.com/papers/83a4d7f7-a099-4a68-acd7-47d37873566b) · [PDF](https://github.com/alext512/primitive-words-fixed-count/blob/f49f13eb042eea96c8adcfc42cf3ceac4fb79702/paper/primitive-words-fixed-count.pdf) · [Lean 4 proofs and verification](https://github.com/alext512/primitive-words-fixed-count/tree/f49f13eb042eea96c8adcfc42cf3ceac4fb79702/lean) · [Repository](https://github.com/alext512/primitive-words-fixed-count)
 
 ## Word Separation
 

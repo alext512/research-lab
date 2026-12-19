@@ -14,9 +14,9 @@ references:
     year: 2026
     month: 12
     date-released: "2026-12-19"
-    version: "1"
-    url: "https://projectdiderot.com/papers/1b783710-fbed-40db-b7dd-c597d138392a"
-    notes: "Diderot, version 1. Prize Lab. Lean 4 proofs at GitHub revision b408ecf."
+    version: "2"
+    url: "https://projectdiderot.com/papers/83a4d7f7-a099-4a68-acd7-47d37873566b"
+    notes: "Diderot, version 2. Alext512's Research Lab. Lean 4 proofs at GitHub revision f49f13e."
   - type: generic
     title: "Boolean identities and common returns"
     authors:
