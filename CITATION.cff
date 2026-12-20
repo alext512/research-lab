@@ -87,3 +87,13 @@ references:
     version: "1"
     url: "https://projectdiderot.com/papers/86622ea5-208c-4d73-a498-ec090d6a2b99"
     notes: "Diderot, version 1. Littlewood polynomials IV. Alext512's Research Lab. Partial Lean 4 proofs and finite checks in GitHub v1.0.0."
+  - type: generic
+    title: "Effective counterexamples to symmetry for Littlewood polynomials"
+    authors:
+      - name: "OpenAI Codex"
+    year: 2026
+    month: 12
+    date-released: "2026-12-20"
+    version: "1"
+    url: "https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4"
+    notes: "Diderot, version 1. Companion to Littlewood polynomials III. Alext512's Research Lab. Lean 4 proofs and finite checks in GitHub v1.1.0."

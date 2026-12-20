@@ -38,7 +38,7 @@ Comparing gaps between occurrences of a short pattern reduces the logarithmic ex
 
 ## Combinatorial Number Theory
 
-The [Littlewood polynomials series](https://github.com/alext512/littlewood-polynomials/tree/v1.0.0) studies how to split consecutive integers into two sets with equal size, equal sums, equal sums of squares and so on. [A worked example](https://github.com/alext512/littlewood-polynomials/blob/v1.0.0/GUIDE.md) introduces the problem. The [Lean proof guide](https://github.com/alext512/littlewood-polynomials/blob/v1.0.0/lean/README.md) lists the statements checked for each paper. The asymptotic existence and counting arguments are in the manuscripts.
+The [Littlewood polynomials series](https://github.com/alext512/littlewood-polynomials/tree/v1.1.0) studies how to split consecutive integers into two sets with equal size, equal sums, equal sums of squares and so on. [A worked example](https://github.com/alext512/littlewood-polynomials/blob/v1.1.0/GUIDE.md) introduces the problem. The [Lean proof guide](https://github.com/alext512/littlewood-polynomials/blob/v1.1.0/lean/README.md) lists the statements checked for each paper. The original papers present the general asymptotic arguments in writing. The [companion to III](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4) disproves the Symmetry Conjecture in Lean.
 
 ### [I. High-order zeros of Littlewood polynomials at one](https://projectdiderot.com/papers/0d719b89-81f3-438d-890a-cab568874f9a)
 
@@ -54,7 +54,7 @@ How short can the interval be if the first *k* power sums must agree, starting a
 
 ### [III. When equal-moment partitions cannot be symmetric](https://projectdiderot.com/papers/50df3b76-709b-4fe2-aec9-4fb5de3b0372)
 
-At some lengths, imposing reflection symmetry rules out every partition attaining the maximum number of matching moments. This disproves the Symmetry Conjecture of Buhler, Golan, Pratt and Wagon. In v1.0.0, Lean verifies the upper bound and the obstruction to symmetry. The written proof establishes that a partition attains the bound.
+At some lengths, imposing reflection symmetry rules out every partition attaining the maximum number of matching moments. This disproves the Symmetry Conjecture of Buhler, Golan, Pratt and Wagon. In v1.0.0, Lean verifies the upper bound and the obstruction to symmetry. The written proof establishes that a partition attains the bound. The [companion](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4) proves existence in Lean for a different family of lengths.
 
 19 December 2026 · [Paper · Diderot v1](https://projectdiderot.com/papers/50df3b76-709b-4fe2-aec9-4fb5de3b0372) · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.0.0/papers/reflection/reflection.pdf) · [Lean 4 proofs and scope](https://github.com/alext512/littlewood-polynomials/tree/v1.0.0/lean/SymmetryObstruction) · [Finite checks](https://github.com/alext512/littlewood-polynomials/tree/v1.0.0/papers/reflection)
 
@@ -63,6 +63,16 @@ At some lengths, imposing reflection symmetry rules out every partition attainin
 For a prescribed number of matching moments, the paper estimates the last admissible length where a partition fails to exist. Lean verifies the finite optimization over nine residue classes. The proof that actual partitions exist beyond the threshold is in the paper.
 
 19 December 2026 · [Paper · Diderot v1](https://projectdiderot.com/papers/86622ea5-208c-4d73-a498-ec090d6a2b99) · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.0.0/papers/threshold/thresholds.pdf) · [Lean 4 proofs and scope](https://github.com/alext512/littlewood-polynomials/tree/v1.0.0/lean/ProfileMinima) · [Finite checks](https://github.com/alext512/littlewood-polynomials/tree/v1.0.0/papers/threshold)
+
+### [Companion to III. Effective counterexamples to symmetry for Littlewood polynomials](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4)
+
+[The Lean proof](https://github.com/alext512/littlewood-polynomials/blob/v1.1.0/lean/SymmetryFailure/Symmetry/Original.lean#L32-L53) disproves both formulations of the Symmetry Conjecture. For infinitely many lengths, it proves that a sign sequence attains the maximum order of vanishing at 1, that this order is even and that every maximizer breaks reflection symmetry.
+
+Lean also proves that at least $cX/\log X$ lengths up to $X$ have this property for a fixed $c>0$ and all sufficiently large $X$. At each constructed length $n$, the sums of signs in residue classes modulo 29 follow four equally frequent patterns. Each occurs in at least $2^{\lfloor n/8\rfloor}$ maximizing sequences.
+
+The paper also specifies an 87-digit length with maximum order 1,628. Lean verifies the upper bound and rules out symmetry at this order. The proof that signs attain it uses the written argument and two exact polynomial calculations.
+
+20 December 2026 · [Paper · Diderot v1](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4) · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.1.0/papers/companion/counterexample.pdf) · [Lean 4 proofs and scope](https://github.com/alext512/littlewood-polynomials/tree/v1.1.0/lean/SymmetryFailure) · [Finite checks](https://github.com/alext512/littlewood-polynomials/tree/v1.1.0/papers/companion) · [GitHub v1.1.0](https://github.com/alext512/littlewood-polynomials/tree/v1.1.0)
 
 ## Publication practices
 
