@@ -18,6 +18,12 @@ For each positive integer *n*, the paper gives a context-free grammar for primit
 
 The [Word Separation project](https://github.com/alext512/word-separation-notes) asks how many states an automaton needs to accept one word and reject another.
 
+### [Superpolylogarithmic lower bounds for nondeterministic word separation](https://projectdiderot.com/papers/0fe4f54d-47ee-458a-80a8-12151476b6a9)
+
+For every sufficiently large length $L$, one pair with matching bit counts needs at least $\exp(c(\log L/\log\log L)^{1/4})$ states in either NFA direction, with arbitrary transitions and unrestricted paths. This improves the numerical bound in *Short identities for relations* beyond every fixed power of $\log L$. The transfer from permutations to relations is unconditional. The rate uses Xu and Regan’s classification-dependent permutation estimate. The sharp growth remains open. Written proof and four finite checks.
+
+21 December 2026 · [Paper · Diderot v1](https://projectdiderot.com/papers/0fe4f54d-47ee-458a-80a8-12151476b6a9) · [PDF](https://github.com/alext512/word-separation-notes/blob/v1.8.0/Superpolylogarithmic-lower-bounds-for-nondeterministic-word-separation.pdf) · [Editable text](https://github.com/alext512/word-separation-notes/blob/v1.8.0/Superpolylogarithmic-lower-bounds-for-nondeterministic-word-separation.md) · [Reproducible checks](https://github.com/alext512/word-separation-notes/tree/v1.8.0/checks/traces) · [Release v1.8.0](https://github.com/alext512/word-separation-notes/releases/tag/v1.8.0)
+
 ### [Short identities for relations and the cost of NFA separation](https://projectdiderot.com/papers/17d04487-6655-4c59-8109-8fa12bebe9a4)
 
 Can guessing always separate two known binary words with logarithmically many states? For every sufficiently large length $L$, one pair with matching bit counts needs at least order $`(\log L)^2/\log\log L`$ states in either direction, even with arbitrary transition relations. This improves the earlier logarithmic lower bound and removes the path restriction from the lower bound in the ambiguity paper. The numerical rate uses Xu and Regan’s Theorem 1.2. A weaker result avoiding the classification of finite simple groups also rules out logarithmic size. The sharp rate remains open. Written proof and four finite checks.
