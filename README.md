@@ -62,7 +62,7 @@ Comparing gaps between occurrences of a short pattern reduces the logarithmic ex
 
 ## Combinatorial Number Theory
 
-The [Littlewood polynomials series](https://github.com/alext512/littlewood-polynomials/tree/v1.6.0) studies how to split consecutive integers into two sets with equal size, equal sums, equal sums of squares and so on. [A worked example](https://github.com/alext512/littlewood-polynomials/blob/v1.6.0/GUIDE.md) introduces the problem. The [Lean proof guide](https://github.com/alext512/littlewood-polynomials/blob/v1.6.0/lean/README.md) lists the statements checked for each paper. The original papers present the general asymptotic arguments in writing. The [companion to III](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4) disproves the Symmetry Conjecture in Lean.
+The [Littlewood polynomials series](https://github.com/alext512/littlewood-polynomials/tree/v1.7.0) studies how to split consecutive integers into two sets with equal size, equal sums, equal sums of squares and so on. [A worked example](https://github.com/alext512/littlewood-polynomials/blob/v1.7.0/GUIDE.md) introduces the problem. The [Lean proof guide](https://github.com/alext512/littlewood-polynomials/blob/v1.7.0/lean/README.md) lists the statements checked for each paper. The original papers present the general asymptotic arguments in writing. The [companion to III](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4) disproves the Symmetry Conjecture in Lean.
 
 ### [I. High-order zeros of Littlewood polynomials at one](https://projectdiderot.com/papers/0d719b89-81f3-438d-890a-cab568874f9a)
 
@@ -115,6 +115,14 @@ For sufficiently large lengths, one arithmetic test gives a necessary condition 
 Can we read one sign without constructing the whole word? For $2^{v_2(n)}>k$ and $n\ge S E^{240}$ with $S,E$ defined in §1, an algorithm gives any requested sign of a length-$n$ word of exact order $k$, with the prescribed reflection or neither symmetry. Its bit cost is polynomial in the numerical order $k$ and $\log n$, including setup. The construction complements the feasibility test in VI. Failing the sufficient size test leaves existence open unless a separate obstruction applies. Written proofs, four reproducible checks and Lean proofs for finite moment identities under explicit hypotheses.
 
 21 December 2026 · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.4.0/papers/individual-signs/individual-signs.pdf) · [Editable text](https://github.com/alext512/littlewood-polynomials/blob/v1.4.0/papers/individual-signs/individual-signs.md) · [Code and examples](https://github.com/alext512/littlewood-polynomials/tree/v1.4.0/papers/individual-signs) · [Lean proofs and scope](https://github.com/alext512/littlewood-polynomials/tree/v1.4.0/papers/individual-signs/lean) · [Release v1.4.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.4.0)
+
+### [VIII. Exact arithmetic criteria and verification of Littlewood orders](https://github.com/alext512/littlewood-polynomials/blob/v1.7.0/papers/exact-orders/exact-orders.pdf)
+
+Two arithmetic criteria decide feasibility at every length using compatible residue data at one common real point. A small uncertainty bound can also allow recovery on a fixed branch. Where the cheaper bounds in Paper VI can disagree, these tests remain exact but can require a large search. Paper VII still supplies direct access to individual signs in its stated range.
+
+For equal splits, checking a positive certificate costs $O(n^{1-c})$ bit operations after reading the input, for an absolute $c>0$ at every order. The bound includes reading the certificate. There is no matching bound for finding a certificate or proving absence. Written proofs and nine finite checks, with no Lean claim and no decision on order 13 at length 480.
+
+21 December 2026 · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.7.0/papers/exact-orders/exact-orders.pdf) · [Markdown](https://github.com/alext512/littlewood-polynomials/blob/v1.7.0/papers/exact-orders/exact-orders.md) · [TeX](https://github.com/alext512/littlewood-polynomials/blob/v1.7.0/papers/exact-orders/exact-orders.tex) · [Checks](https://github.com/alext512/littlewood-polynomials/tree/v1.7.0/papers/exact-orders) · [Release v1.7.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.7.0)
 
 ## Publication practices
 

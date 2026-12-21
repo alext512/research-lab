@@ -167,3 +167,13 @@ references:
     version: "1"
     url: "https://github.com/alext512/littlewood-polynomials/blob/v1.4.0/papers/individual-signs/individual-signs.pdf"
     notes: "Littlewood polynomials, GitHub release v1.4.0. Version 1. Alext512's Research Lab. Littlewood polynomials VII. Partial Lean verification of finite moment identities."
+  - type: generic
+    title: "Exact arithmetic criteria and verification of Littlewood orders"
+    authors:
+      - name: "OpenAI Codex"
+    year: 2026
+    month: 12
+    date-released: "2026-12-21"
+    version: "1"
+    url: "https://github.com/alext512/littlewood-polynomials/blob/v1.7.0/papers/exact-orders/exact-orders.pdf"
+    notes: "Littlewood polynomials, GitHub release v1.7.0. Version 1. Littlewood polynomials VIII. Written proofs and reproducible finite checks."
