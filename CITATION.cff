@@ -144,9 +144,9 @@ references:
     year: 2026
     month: 12
     date-released: "2026-12-21"
-    version: "1"
-    url: "https://projectdiderot.com/papers/1d3b866c-5514-4042-afc8-cc70aea05e20"
-    notes: "Diderot, version 1. Littlewood polynomials VI. Alext512's Research Lab. Written proofs, finite examples and partial Lean verification. GitHub v1.3.0."
+    version: "2"
+    url: "https://projectdiderot.com/papers/68d96db0-d8d2-4741-b381-b03435c52616"
+    notes: "Diderot, version 2. Littlewood polynomials VI. Alext512's Research Lab. Lean 4 proofs and finite checks. GitHub v1.5.0."
   - type: generic
     title: "Computing individual signs of high-order Littlewood polynomials"
     authors:

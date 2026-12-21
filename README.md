@@ -56,7 +56,7 @@ Comparing gaps between occurrences of a short pattern reduces the logarithmic ex
 
 ## Combinatorial Number Theory
 
-The [Littlewood polynomials series](https://github.com/alext512/littlewood-polynomials/tree/v1.4.0) studies how to split consecutive integers into two sets with equal size, equal sums, equal sums of squares and so on. [A worked example](https://github.com/alext512/littlewood-polynomials/blob/v1.4.0/GUIDE.md) introduces the problem. The [Lean proof guide](https://github.com/alext512/littlewood-polynomials/blob/v1.4.0/lean/README.md) lists the statements checked for each paper. The original papers present the general asymptotic arguments in writing. The [companion to III](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4) disproves the Symmetry Conjecture in Lean.
+The [Littlewood polynomials series](https://github.com/alext512/littlewood-polynomials/tree/v1.5.0) studies how to split consecutive integers into two sets with equal size, equal sums, equal sums of squares and so on. [A worked example](https://github.com/alext512/littlewood-polynomials/blob/v1.5.0/GUIDE.md) introduces the problem. The [Lean proof guide](https://github.com/alext512/littlewood-polynomials/blob/v1.5.0/lean/README.md) lists the statements checked for each paper. The original papers present the general asymptotic arguments in writing. The [companion to III](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4) disproves the Symmetry Conjecture in Lean.
 
 ### [I. High-order zeros of Littlewood polynomials at one](https://projectdiderot.com/papers/0d719b89-81f3-438d-890a-cab568874f9a)
 
@@ -98,11 +98,11 @@ For 1,093 even orders of vanishing at one, requiring a palindrome doubles the sh
 
 21 December 2026 · [Paper · Diderot v1](https://projectdiderot.com/papers/ae9d6d78-dc24-43a6-925a-1743e7b3058b) · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.2.0/papers/shortest-reflection/shortest-reflection.pdf) · [Source and finite checks](https://github.com/alext512/littlewood-polynomials/tree/v1.2.0/papers/shortest-reflection) · [Partial Lean proofs](https://github.com/alext512/littlewood-polynomials/tree/v1.2.0/papers/shortest-reflection/lean) · [Release v1.2.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.2.0)
 
-### [VI. An arithmetic test for Littlewood orders](https://projectdiderot.com/papers/1d3b866c-5514-4042-afc8-cc70aea05e20)
+### [VI. An arithmetic test for Littlewood orders](https://projectdiderot.com/papers/68d96db0-d8d2-4741-b381-b03435c52616)
 
-For sufficiently large lengths, one arithmetic test gives a necessary condition for order at least $k$ and a sufficient condition for order exactly $k$. At most $X^{1/8+o(1)}$ lengths through $X$ have a gap between the tests for any order, with or without prescribed reflection. Lean checks parts of the padding, counting and residue arguments. The construction of signs and the final bound rely on the written proofs.
+For sufficiently large lengths, one arithmetic test gives a necessary condition for order at least $k$ and a sufficient condition for order exactly $k$. At most $X^{1/8+o(1)}$ lengths through $X$ have a gap between the tests for any order, with or without prescribed reflection. Version 2 includes Lean proofs of both theorems and the count in each successful class.
 
-21 December 2026 · [Paper · Diderot v1](https://projectdiderot.com/papers/1d3b866c-5514-4042-afc8-cc70aea05e20) · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.3.0/papers/arithmetic-test/arithmetic-test.pdf) · [Source and finite checks](https://github.com/alext512/littlewood-polynomials/tree/v1.3.0/papers/arithmetic-test) · [Partial Lean proofs](https://github.com/alext512/littlewood-polynomials/tree/v1.3.0/papers/arithmetic-test/lean) · [Release v1.3.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.3.0)
+21 December 2026 · [Paper · Diderot v2](https://projectdiderot.com/papers/68d96db0-d8d2-4741-b381-b03435c52616) · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.5.0/papers/arithmetic-test/arithmetic-test.pdf) · [Lean proof](https://github.com/alext512/littlewood-polynomials/tree/v1.5.0/papers/arithmetic-test/lean/Full) · [Source and finite checks](https://github.com/alext512/littlewood-polynomials/tree/v1.5.0/papers/arithmetic-test) · [Release v1.5.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.5.0)
 
 ### [VII. Computing individual signs of high-order Littlewood polynomials](https://github.com/alext512/littlewood-polynomials/blob/v1.4.0/papers/individual-signs/individual-signs.pdf)
 
