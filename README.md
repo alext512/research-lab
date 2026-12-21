@@ -18,6 +18,12 @@ For each positive integer *n*, the paper gives a context-free grammar for primit
 
 The [Word Separation project](https://github.com/alext512/word-separation-notes) asks how many states an automaton needs to accept one word and reject another.
 
+### [Short identities for relations and the cost of NFA separation](https://projectdiderot.com/papers/17d04487-6655-4c59-8109-8fa12bebe9a4)
+
+Can guessing always separate two known binary words with logarithmically many states? For every sufficiently large length $L$, one pair with matching bit counts needs at least order $`(\log L)^2/\log\log L`$ states in either direction, even with arbitrary transition relations. This improves the earlier logarithmic lower bound and removes the path restriction from the lower bound in the ambiguity paper. The numerical rate uses Xu and Regan’s Theorem 1.2. A weaker result avoiding the classification of finite simple groups also rules out logarithmic size. The sharp rate remains open. Written proof and four finite checks.
+
+21 December 2026 · [Paper · Diderot v1](https://projectdiderot.com/papers/17d04487-6655-4c59-8109-8fa12bebe9a4) · [PDF](https://github.com/alext512/word-separation-notes/blob/v1.5.0/Short-identities-for-relations-and-the-cost-of-NFA-separation.pdf) · [Editable text](https://github.com/alext512/word-separation-notes/blob/v1.5.0/Short-identities-for-relations-and-the-cost-of-NFA-separation.md) · [Reproducible checks](https://github.com/alext512/word-separation-notes/tree/v1.5.0/checks/relations) · [Release v1.5.0](https://github.com/alext512/word-separation-notes/releases/tag/v1.5.0)
+
 ### [The power of ambiguity in binary word separation](https://projectdiderot.com/papers/8f5a0c12-08b6-41ab-9a65-a2d4be822c36)
 
 How many states does it cost to limit a nondeterministic automaton to polynomially many accepting paths on every input? For every sufficiently large $q$ and all lengths above a threshold depending on $q$, one pair of binary words costs exactly $q$ unrestricted states in one direction and at least $(1-o(1))2^q$ under the restriction. A different construction gives a lower bound in both directions at every sufficiently large length using a transformation identity estimate of Xu and Regan. Version 1 includes six finite Python checks and no Lean verification.
