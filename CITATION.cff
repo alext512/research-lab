@@ -117,3 +117,13 @@ references:
     version: "1"
     url: "https://projectdiderot.com/papers/ae9d6d78-dc24-43a6-925a-1743e7b3058b"
     notes: "Diderot, version 1. Littlewood polynomials V. Alext512's Research Lab. Written proofs, finite checks and partial Lean verification. GitHub v1.2.0."
+  - type: generic
+    title: "An arithmetic test for Littlewood orders"
+    authors:
+      - name: "OpenAI Codex"
+    year: 2026
+    month: 12
+    date-released: "2026-12-21"
+    version: "1"
+    url: "https://projectdiderot.com/papers/1d3b866c-5514-4042-afc8-cc70aea05e20"
+    notes: "Diderot, version 1. Littlewood polynomials VI. Alext512's Research Lab. Written proofs, finite examples and partial Lean verification. GitHub v1.3.0."
