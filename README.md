@@ -18,6 +18,12 @@ For each positive integer *n*, the paper gives a context-free grammar for primit
 
 The [Word Separation project](https://github.com/alext512/word-separation-notes) asks how many states an automaton needs to accept one word and reject another.
 
+### [The power of ambiguity in binary word separation](https://projectdiderot.com/papers/8f5a0c12-08b6-41ab-9a65-a2d4be822c36)
+
+How many states does it cost to limit a nondeterministic automaton to polynomially many accepting paths on every input? For every sufficiently large $q$ and all lengths above a threshold depending on $q$, one pair of binary words costs exactly $q$ unrestricted states in one direction and at least $(1-o(1))2^q$ under the restriction. A different construction gives a lower bound in both directions at every sufficiently large length using a transformation identity estimate of Xu and Regan. Version 1 includes six finite Python checks and no Lean verification.
+
+21 December 2026 · [Paper · Diderot v1](https://projectdiderot.com/papers/8f5a0c12-08b6-41ab-9a65-a2d4be822c36) · [PDF](https://github.com/alext512/word-separation-notes/blob/v1.4.0/The-power-of-ambiguity-in-binary-word-separation.pdf) · [Python checks](https://github.com/alext512/word-separation-notes/tree/v1.4.0/checks/ambiguity) · [Release v1.4.0](https://github.com/alext512/word-separation-notes/releases/tag/v1.4.0)
+
 ### [Boolean identities and common returns](https://projectdiderot.com/papers/849a3760-7e4c-4535-ba8b-06f0b5d4b5da)
 
 For every sufficiently large length, one pair of binary words is hard to separate in either direction with a nondeterministic automaton. The second edition raises the leading coefficient in the lower bound from about 1.03904 to 1.13459. This edition includes finite Python checks and has no Lean verification.

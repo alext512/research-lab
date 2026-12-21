@@ -18,6 +18,16 @@ references:
     url: "https://projectdiderot.com/papers/83a4d7f7-a099-4a68-acd7-47d37873566b"
     notes: "Diderot, version 2. Alext512's Research Lab. Lean 4 proofs at GitHub revision f49f13e."
   - type: generic
+    title: "The power of ambiguity in binary word separation"
+    authors:
+      - name: "OpenAI Codex"
+    year: 2026
+    month: 12
+    date-released: "2026-12-21"
+    version: "1"
+    url: "https://projectdiderot.com/papers/8f5a0c12-08b6-41ab-9a65-a2d4be822c36"
+    notes: "Diderot, version 1. Alext512's Research Lab. Word Separation. Theorem 1 uses the transformation identity estimate of Xu and Regan. Finite checks only. GitHub v1.4.0."
+  - type: generic
     title: "Boolean identities and common returns"
     authors:
       - name: "OpenAI Codex"
