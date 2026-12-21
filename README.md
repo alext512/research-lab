@@ -44,7 +44,7 @@ Comparing gaps between occurrences of a short pattern reduces the logarithmic ex
 
 ## Combinatorial Number Theory
 
-The [Littlewood polynomials series](https://github.com/alext512/littlewood-polynomials/tree/v1.1.0) studies how to split consecutive integers into two sets with equal size, equal sums, equal sums of squares and so on. [A worked example](https://github.com/alext512/littlewood-polynomials/blob/v1.1.0/GUIDE.md) introduces the problem. The [Lean proof guide](https://github.com/alext512/littlewood-polynomials/blob/v1.1.0/lean/README.md) lists the statements checked for each paper. The original papers present the general asymptotic arguments in writing. The [companion to III](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4) disproves the Symmetry Conjecture in Lean.
+The [Littlewood polynomials series](https://github.com/alext512/littlewood-polynomials/tree/v1.2.0) studies how to split consecutive integers into two sets with equal size, equal sums, equal sums of squares and so on. [A worked example](https://github.com/alext512/littlewood-polynomials/blob/v1.2.0/GUIDE.md) introduces the problem. The [Lean proof guide](https://github.com/alext512/littlewood-polynomials/blob/v1.2.0/lean/README.md) lists the statements checked for each paper. The original papers present the general asymptotic arguments in writing. The [companion to III](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4) disproves the Symmetry Conjecture in Lean.
 
 ### [I. High-order zeros of Littlewood polynomials at one](https://projectdiderot.com/papers/0d719b89-81f3-438d-890a-cab568874f9a)
 
@@ -79,6 +79,12 @@ Lean also proves that at least $cX/\log X$ lengths up to $X$ have this property 
 The paper also specifies an 87-digit length with maximum order 1,628. Lean verifies the upper bound and rules out symmetry at this order. The proof that signs attain it uses the written argument and two exact polynomial calculations.
 
 20 December 2026 · [Paper · Diderot v1](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4) · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.1.0/papers/companion/counterexample.pdf) · [Lean 4 proofs and scope](https://github.com/alext512/littlewood-polynomials/tree/v1.1.0/lean/SymmetryFailure) · [Finite checks](https://github.com/alext512/littlewood-polynomials/tree/v1.1.0/papers/companion) · [GitHub v1.1.0](https://github.com/alext512/littlewood-polynomials/tree/v1.1.0)
+
+### [V. Reflection at the shortest length for Littlewood polynomials](https://projectdiderot.com/papers/ae9d6d78-dc24-43a6-925a-1743e7b3058b)
+
+For 1,093 even orders of vanishing at one, requiring a palindrome doubles the shortest length. In a separate interval of 29,791 consecutive orders, even allowing either reflection and higher orders raises the minimum from $3B$ to $4B$ for an explicit $B$. Lean checks selected steps. The existence of the signs and the global minima rely on the written proofs.
+
+21 December 2026 · [Paper · Diderot v1](https://projectdiderot.com/papers/ae9d6d78-dc24-43a6-925a-1743e7b3058b) · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.2.0/papers/shortest-reflection/shortest-reflection.pdf) · [Source and finite checks](https://github.com/alext512/littlewood-polynomials/tree/v1.2.0/papers/shortest-reflection) · [Partial Lean proofs](https://github.com/alext512/littlewood-polynomials/tree/v1.2.0/papers/shortest-reflection/lean) · [Release v1.2.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.2.0)
 
 ## Publication practices
 
