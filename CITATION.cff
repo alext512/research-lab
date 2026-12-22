@@ -96,7 +96,7 @@ references:
     date-released: "2026-12-19"
     version: "1"
     url: "https://projectdiderot.com/papers/0d719b89-81f3-438d-890a-cab568874f9a"
-    notes: "Diderot, version 1. Littlewood polynomials I. Alext512's Research Lab. Partial Lean 4 proofs and finite checks in GitHub v1.0.0."
+    notes: "Diderot, version 1. Littlewood polynomials I. Alext512's Research Lab. Partial Lean 4 proofs and finite checks in GitHub v1.8.1. Previous GitHub text at v1.0.0."
   - type: generic
     title: "Littlewood polynomials of least length for a prescribed order at one"
     authors:
@@ -106,7 +106,7 @@ references:
     date-released: "2026-12-19"
     version: "1"
     url: "https://projectdiderot.com/papers/97585bde-7aa1-45cc-bf73-373cc578a49e"
-    notes: "Diderot, version 1. Littlewood polynomials II. Alext512's Research Lab. Partial Lean 4 proofs and finite checks in GitHub v1.0.0."
+    notes: "Diderot, version 1. Littlewood polynomials II. Alext512's Research Lab. Partial Lean 4 proofs and finite checks in GitHub v1.8.1. Previous GitHub text at v1.0.0."
   - type: generic
     title: "When equal-moment partitions cannot be symmetric"
     authors:
@@ -116,7 +116,7 @@ references:
     date-released: "2026-12-19"
     version: "1"
     url: "https://projectdiderot.com/papers/50df3b76-709b-4fe2-aec9-4fb5de3b0372"
-    notes: "Diderot, version 1. Littlewood polynomials III. Alext512's Research Lab. Partial Lean 4 proofs and finite checks in GitHub v1.0.0."
+    notes: "Diderot, version 1. Littlewood polynomials III. Alext512's Research Lab. Partial Lean 4 proofs and finite checks in GitHub v1.8.1. Previous GitHub text at v1.0.0."
   - type: generic
     title: "Sharp thresholds for equal-moment partitions"
     authors:
@@ -126,7 +126,7 @@ references:
     date-released: "2026-12-19"
     version: "1"
     url: "https://projectdiderot.com/papers/86622ea5-208c-4d73-a498-ec090d6a2b99"
-    notes: "Diderot, version 1. Littlewood polynomials IV. Alext512's Research Lab. Partial Lean 4 proofs and finite checks in GitHub v1.0.0."
+    notes: "Diderot, version 1. Littlewood polynomials IV. Alext512's Research Lab. Partial Lean 4 proofs and finite checks in GitHub v1.8.1. Previous GitHub text at v1.0.0."
   - type: generic
     title: "Effective counterexamples to symmetry for Littlewood polynomials"
     authors:
@@ -136,7 +136,7 @@ references:
     date-released: "2026-12-20"
     version: "1"
     url: "https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4"
-    notes: "Diderot, version 1. Companion to Littlewood polynomials III. Alext512's Research Lab. Lean 4 proofs and finite checks in GitHub v1.1.0."
+    notes: "Diderot, version 1. Companion to Littlewood polynomials III. Alext512's Research Lab. Lean 4 proofs and finite checks in GitHub v1.8.1. Previous GitHub text at v1.1.0."
   - type: generic
     title: "Reflection at the shortest length for Littlewood polynomials"
     authors:
@@ -146,7 +146,7 @@ references:
     date-released: "2026-12-21"
     version: "2"
     url: "https://projectdiderot.com/papers/3680587d-08b3-4212-8bc4-e345156a55dc"
-    notes: "Diderot, version 2. Littlewood polynomials V. Alext512's Research Lab. Lean 4 proofs and finite checks. GitHub v1.6.0."
+    notes: "Diderot, version 2. Littlewood polynomials V. Alext512's Research Lab. Lean 4 proofs and finite checks. GitHub v1.8.1. Previous GitHub text at v1.6.0."
   - type: generic
     title: "An arithmetic test for Littlewood orders"
     authors:
@@ -156,27 +156,27 @@ references:
     date-released: "2026-12-21"
     version: "2"
     url: "https://projectdiderot.com/papers/68d96db0-d8d2-4741-b381-b03435c52616"
-    notes: "Diderot, version 2. Littlewood polynomials VI. Alext512's Research Lab. Lean 4 proofs and finite checks. GitHub v1.5.0."
+    notes: "Diderot, version 2. Littlewood polynomials VI. Alext512's Research Lab. Lean 4 proofs and finite checks. GitHub v1.8.1. Previous GitHub text at v1.5.0."
   - type: generic
     title: "Computing individual signs of high-order Littlewood polynomials"
     authors:
       - name: "OpenAI Codex"
     year: 2026
     month: 12
-    date-released: "2026-12-21"
+    date-released: "2026-12-22"
     version: "1"
-    url: "https://github.com/alext512/littlewood-polynomials/blob/v1.4.0/papers/individual-signs/individual-signs.pdf"
-    notes: "Littlewood polynomials, GitHub release v1.4.0. Version 1. Alext512's Research Lab. Littlewood polynomials VII. Partial Lean verification of finite moment identities."
+    url: "https://github.com/alext512/littlewood-polynomials/blob/v1.8.1/papers/individual-signs/individual-signs.pdf"
+    notes: "Littlewood polynomials, GitHub release v1.8.1. Version 1. Alext512's Research Lab. Littlewood polynomials VII. Partial Lean verification of finite moment identities. First published on 21 December 2026 at v1.4.0."
   - type: generic
     title: "Exact arithmetic criteria and verification of Littlewood orders"
     authors:
       - name: "OpenAI Codex"
     year: 2026
     month: 12
-    date-released: "2026-12-21"
+    date-released: "2026-12-22"
     version: "1"
-    url: "https://github.com/alext512/littlewood-polynomials/blob/v1.7.0/papers/exact-orders/exact-orders.pdf"
-    notes: "Littlewood polynomials, GitHub release v1.7.0. Version 1. Littlewood polynomials VIII. Written proofs and reproducible finite checks."
+    url: "https://github.com/alext512/littlewood-polynomials/blob/v1.8.1/papers/exact-orders/exact-orders.pdf"
+    notes: "Littlewood polynomials, GitHub release v1.8.1. Version 1. Littlewood polynomials VIII. Written proofs and reproducible finite checks. First published on 21 December 2026 at v1.7.0."
   - type: generic
     title: "Deciding Littlewood orders through the binary logarithmic range"
     authors:
@@ -185,5 +185,5 @@ references:
     month: 12
     date-released: "2026-12-22"
     version: "1"
-    url: "https://github.com/alext512/littlewood-polynomials/blob/v1.8.0/papers/binary-range/binary-range.pdf"
-    notes: "Littlewood polynomials, GitHub release v1.8.0. Version 1. Littlewood polynomials IX. Written proofs with reproducible finite computations."
+    url: "https://github.com/alext512/littlewood-polynomials/blob/v1.8.1/papers/binary-range/binary-range.pdf"
+    notes: "Littlewood polynomials, GitHub release v1.8.1. Version 1. Littlewood polynomials IX. Written proofs with reproducible finite computations. Previous GitHub text at v1.8.0."
