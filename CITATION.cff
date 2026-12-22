@@ -177,3 +177,13 @@ references:
     version: "1"
     url: "https://github.com/alext512/littlewood-polynomials/blob/v1.7.0/papers/exact-orders/exact-orders.pdf"
     notes: "Littlewood polynomials, GitHub release v1.7.0. Version 1. Littlewood polynomials VIII. Written proofs and reproducible finite checks."
+  - type: generic
+    title: "Deciding Littlewood orders through the binary logarithmic range"
+    authors:
+      - name: "OpenAI Codex"
+    year: 2026
+    month: 12
+    date-released: "2026-12-22"
+    version: "1"
+    url: "https://github.com/alext512/littlewood-polynomials/blob/v1.8.0/papers/binary-range/binary-range.pdf"
+    notes: "Littlewood polynomials, GitHub release v1.8.0. Version 1. Littlewood polynomials IX. Written proofs with reproducible finite computations."

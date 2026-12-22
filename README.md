@@ -62,7 +62,7 @@ Comparing gaps between occurrences of a short pattern reduces the logarithmic ex
 
 ## Combinatorial Number Theory
 
-The [Littlewood polynomials series](https://github.com/alext512/littlewood-polynomials/tree/v1.7.0) studies how to split consecutive integers into two sets with equal size, equal sums, equal sums of squares and so on. [A worked example](https://github.com/alext512/littlewood-polynomials/blob/v1.7.0/GUIDE.md) introduces the problem. The [Lean proof guide](https://github.com/alext512/littlewood-polynomials/blob/v1.7.0/lean/README.md) lists the statements checked for each paper. The original papers present the general asymptotic arguments in writing. The [companion to III](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4) disproves the Symmetry Conjecture in Lean.
+The [Littlewood polynomials series](https://github.com/alext512/littlewood-polynomials/tree/v1.8.0) studies how to split consecutive integers into two sets with equal size, equal sums, equal sums of squares and so on. [A worked example](https://github.com/alext512/littlewood-polynomials/blob/v1.8.0/GUIDE.md) introduces the problem. The [Lean proof guide](https://github.com/alext512/littlewood-polynomials/blob/v1.8.0/lean/README.md) lists the statements checked for each paper. The original papers present the general asymptotic arguments in writing. The [companion to III](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4) disproves the Symmetry Conjecture in Lean.
 
 ### [I. High-order zeros of Littlewood polynomials at one](https://projectdiderot.com/papers/0d719b89-81f3-438d-890a-cab568874f9a)
 
@@ -123,6 +123,14 @@ Two arithmetic criteria decide feasibility at every length using compatible resi
 For equal splits, checking a positive certificate costs $O(n^{1-c})$ bit operations after reading the input, for an absolute $c>0$ at every order. The bound includes reading the certificate. There is no matching bound for finding a certificate or proving absence. Written proofs and nine finite checks, with no Lean claim and no decision on order 13 at length 480.
 
 21 December 2026 · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.7.0/papers/exact-orders/exact-orders.pdf) · [Markdown](https://github.com/alext512/littlewood-polynomials/blob/v1.7.0/papers/exact-orders/exact-orders.md) · [TeX](https://github.com/alext512/littlewood-polynomials/blob/v1.7.0/papers/exact-orders/exact-orders.tex) · [Checks](https://github.com/alext512/littlewood-polynomials/tree/v1.7.0/papers/exact-orders) · [Release v1.7.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.7.0)
+
+### [IX. Deciding Littlewood orders through the binary logarithmic range](https://github.com/alext512/littlewood-polynomials/blob/v1.8.0/papers/binary-range/binary-range.pdf)
+
+For all sufficiently large $n$ and $1\le k\le\lfloor\log_2 n\rfloor$, the order bound modulo two decides existence except on one boundary. There an explicit sum or one cyclic integer test suffices. The rule covers exact and lower-bound orders with three choices of reflection constraint. It resolves the remaining uncertainty of Paper VI in this range. Paper VIII still gives general criteria outside it.
+
+Positive certificates can be checked in time polynomial in the binary input length. Finding one and certifying absence have no such guarantee here. Written proofs with finite computations. No Lean claim, effective starting length or verdict on order 13 at length 480.
+
+22 December 2026 · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.8.0/papers/binary-range/binary-range.pdf) · [Markdown](https://github.com/alext512/littlewood-polynomials/blob/v1.8.0/papers/binary-range/binary-range.md) · [TeX](https://github.com/alext512/littlewood-polynomials/blob/v1.8.0/papers/binary-range/binary-range.tex) · [Checks](https://github.com/alext512/littlewood-polynomials/tree/v1.8.0/papers/binary-range) · [Release v1.8.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.8.0)
 
 ## Publication practices
 
