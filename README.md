@@ -62,7 +62,7 @@ Comparing gaps between occurrences of a short pattern reduces the logarithmic ex
 
 ## Combinatorial Number Theory
 
-The [Littlewood polynomials series](https://github.com/alext512/littlewood-polynomials/tree/v1.15.1) studies how to split consecutive integers into two sets with equal size, equal sums, equal sums of squares and so on. [GitHub v1.15.1](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.15.1) corrects the verification code for Paper XII, Part C §6. [A worked example](https://github.com/alext512/littlewood-polynomials/blob/v1.15.1/GUIDE.md) introduces the problem. The [Lean proof guide](https://github.com/alext512/littlewood-polynomials/blob/v1.15.1/lean/README.md) lists the statements checked for each paper. The original papers present the general asymptotic arguments in writing. The [companion to III](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4) disproves the Symmetry Conjecture in Lean.
+The [Littlewood polynomials series](https://github.com/alext512/littlewood-polynomials/tree/v1.16.0) studies how to split consecutive integers into two sets with equal size, equal sums, equal sums of squares and so on. [GitHub v1.16.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.16.0) adds Paper XVII to the collection with its sources and checks. [A worked example](https://github.com/alext512/littlewood-polynomials/blob/v1.16.0/GUIDE.md) introduces the problem. The [Lean proof guide](https://github.com/alext512/littlewood-polynomials/blob/v1.16.0/lean/README.md) lists the statements checked for each paper. The original papers present the general asymptotic arguments in writing. The [companion to III](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4) disproves the Symmetry Conjecture in Lean.
 
 ### [I. High-order zeros of Littlewood polynomials at one](https://projectdiderot.com/papers/0d719b89-81f3-438d-890a-cab568874f9a)
 
@@ -193,6 +193,16 @@ One may ask for exact order, prescribe either reflection or forbid both, and fix
 Even at a positive maximum order, one word has such a witness. Checking the word proves attainment. The proof gives no comparable search bound. Excluding solutions or establishing maximality requires separate evidence. Written proofs and five finite checks.
 
 26 December 2026 · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.15.0/papers/progression-words/progression-words.pdf) · [Markdown](https://github.com/alext512/littlewood-polynomials/blob/v1.15.0/papers/progression-words/progression-words.md) · [TeX](https://github.com/alext512/littlewood-polynomials/blob/v1.15.0/papers/progression-words/progression-words.tex) · [Checks](https://github.com/alext512/littlewood-polynomials/tree/v1.15.0/papers/progression-words) · [Release v1.15.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.15.0)
+
+### [XVII. Testing Littlewood orders at fixed relative accuracy](https://github.com/alext512/littlewood-polynomials/blob/v1.16.0/papers/fixed-accuracy/fixed-accuracy.pdf)
+
+For one length $n$ and sufficiently large order $k$, how many moments are needed to compare the constraints at different primes? At fixed relative accuracy the number of time moments is bounded independently of $n,k$. One bounded real function must satisfy the conditions at all selected primes. The test varies a scale while keeping the data of $n$ fixed.
+
+With unrestricted signs or the prescribed reflection $f_{n-1-j}=(-1)^k f_j$, the algorithm can prove existence at exact order $k$, exclude order at least $k$, or locate the comparison threshold within a relative margin of $n$. In the third case the sign question can remain open. There is no effective starting order.
+
+The test uses the sign implication of XIV after restoring omitted data. At fixed accuracy and bounded near prime bases the bit cost is polynomial in the input size, even for growing prime powers. Only the improved estimate for exponent one uses Luo’s mixed integer programming theorem. The proof gives no comparable time for finding a sign word. Written proofs and five finite checks.
+
+26 December 2026 · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.16.0/papers/fixed-accuracy/fixed-accuracy.pdf) · [Markdown](https://github.com/alext512/littlewood-polynomials/blob/v1.16.0/papers/fixed-accuracy/fixed-accuracy.md) · [TeX](https://github.com/alext512/littlewood-polynomials/blob/v1.16.0/papers/fixed-accuracy/fixed-accuracy.tex) · [Checks](https://github.com/alext512/littlewood-polynomials/tree/v1.16.0/papers/fixed-accuracy) · [Release v1.16.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.16.0)
 
 ## Publication practices
 
