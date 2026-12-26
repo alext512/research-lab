@@ -62,7 +62,7 @@ Comparing gaps between occurrences of a short pattern reduces the logarithmic ex
 
 ## Combinatorial Number Theory
 
-The [Littlewood polynomials series](https://github.com/alext512/littlewood-polynomials/tree/v1.12.0) studies how to split consecutive integers into two sets with equal size, equal sums, equal sums of squares and so on. The [GitHub release v1.12.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.12.0) adds Paper XIII to the collection with its sources and checks. [A worked example](https://github.com/alext512/littlewood-polynomials/blob/v1.12.0/GUIDE.md) introduces the problem. The [Lean proof guide](https://github.com/alext512/littlewood-polynomials/blob/v1.12.0/lean/README.md) lists the statements checked for each paper. The original papers present the general asymptotic arguments in writing. The [companion to III](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4) disproves the Symmetry Conjecture in Lean.
+The [Littlewood polynomials series](https://github.com/alext512/littlewood-polynomials/tree/v1.13.0) studies how to split consecutive integers into two sets with equal size, equal sums, equal sums of squares and so on. The [GitHub release v1.13.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.13.0) adds Paper XIV to the collection with its sources and checks. [A worked example](https://github.com/alext512/littlewood-polynomials/blob/v1.13.0/GUIDE.md) introduces the problem. The [Lean proof guide](https://github.com/alext512/littlewood-polynomials/blob/v1.13.0/lean/README.md) lists the statements checked for each paper. The original papers present the general asymptotic arguments in writing. The [companion to III](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4) disproves the Symmetry Conjecture in Lean.
 
 ### [I. High-order zeros of Littlewood polynomials at one](https://projectdiderot.com/papers/0d719b89-81f3-438d-890a-cab568874f9a)
 
@@ -163,6 +163,14 @@ A fixed order determines a set of feasible lengths. With prescribed reflection, 
 Paper VI counts possible test disagreements. Here the exact covers count the answers themselves. Separate algorithms compute partial tables for the six order and symmetry choices, with explicit bounds on cost and undecided lengths. There is no effective onset. The proofs are written, with nine finite checks.
 
 26 December 2026 · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.12.0/papers/progression-covers/progression-covers.pdf) · [Markdown](https://github.com/alext512/littlewood-polynomials/blob/v1.12.0/papers/progression-covers/progression-covers.md) · [TeX](https://github.com/alext512/littlewood-polynomials/blob/v1.12.0/papers/progression-covers/progression-covers.tex) · [Checks](https://github.com/alext512/littlewood-polynomials/tree/v1.12.0/papers/progression-covers) · [Release v1.12.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.12.0)
+
+### [XIV. Cyclic tests for high-order Littlewood polynomials](https://github.com/alext512/littlewood-polynomials/blob/v1.13.0/papers/cyclic-tests/cyclic-tests.pdf)
+
+For a sequence of lengths with maximum order $k-1$, the first failing cyclic test for order $k$ is at $2^{k+u-2}$, where $\log n\sim\sqrt{k\log k/2}$ and $u\sim(\log 2)\sqrt{2k/\log k}$. The passing words may vary with the modulus. Paper XI forces many distinct prime bases. Here a single power of two suffices, but every polynomial bound in the length fails.
+
+For sufficiently large $k$ and $\log n\ge\frac12\sqrt{k\log(2k)}$, one test with $\log M=O_C(k\log\log(3k))$ gives a sufficient condition for exact order at every larger length satisfying the congruence and minimum increase in Theorem 4, with fixed $C\ge2$. The theorem leaves the original length undecided on a pass. Written proofs and four finite checks.
+
+26 December 2026 · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.13.0/papers/cyclic-tests/cyclic-tests.pdf) · [Markdown](https://github.com/alext512/littlewood-polynomials/blob/v1.13.0/papers/cyclic-tests/cyclic-tests.md) · [TeX](https://github.com/alext512/littlewood-polynomials/blob/v1.13.0/papers/cyclic-tests/cyclic-tests.tex) · [Checks](https://github.com/alext512/littlewood-polynomials/tree/v1.13.0/papers/cyclic-tests) · [Release v1.13.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.13.0)
 
 ## Publication practices
 
