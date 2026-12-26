@@ -62,7 +62,7 @@ Comparing gaps between occurrences of a short pattern reduces the logarithmic ex
 
 ## Combinatorial Number Theory
 
-The [Littlewood polynomials series](https://github.com/alext512/littlewood-polynomials/tree/v1.15.0) studies how to split consecutive integers into two sets with equal size, equal sums, equal sums of squares and so on. The [GitHub release v1.15.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.15.0) adds Paper XVI to the collection with its sources and checks. [A worked example](https://github.com/alext512/littlewood-polynomials/blob/v1.15.0/GUIDE.md) introduces the problem. The [Lean proof guide](https://github.com/alext512/littlewood-polynomials/blob/v1.15.0/lean/README.md) lists the statements checked for each paper. The original papers present the general asymptotic arguments in writing. The [companion to III](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4) disproves the Symmetry Conjecture in Lean.
+The [Littlewood polynomials series](https://github.com/alext512/littlewood-polynomials/tree/v1.15.1) studies how to split consecutive integers into two sets with equal size, equal sums, equal sums of squares and so on. [GitHub v1.15.1](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.15.1) corrects the verification code for Paper XII, Part C §6. [A worked example](https://github.com/alext512/littlewood-polynomials/blob/v1.15.1/GUIDE.md) introduces the problem. The [Lean proof guide](https://github.com/alext512/littlewood-polynomials/blob/v1.15.1/lean/README.md) lists the statements checked for each paper. The original papers present the general asymptotic arguments in writing. The [companion to III](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4) disproves the Symmetry Conjecture in Lean.
 
 ### [I. High-order zeros of Littlewood polynomials at one](https://projectdiderot.com/papers/0d719b89-81f3-438d-890a-cab568874f9a)
 
@@ -154,7 +154,9 @@ An odd integral lift and a real lift with a specified margin suffice for exact o
 
 A constructive argument gives individual signs with separate length costs for the elementary lower bound and an auxiliary polynomial. One short input per order gives polynomial query cost near that bound. The uniform alternative costs more. The paper gives written proofs and five finite checks.
 
-26 December 2026 · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.11.0/papers/remainder-rounding/remainder-rounding.pdf) · [Markdown](https://github.com/alext512/littlewood-polynomials/blob/v1.11.0/papers/remainder-rounding/remainder-rounding.md) · [TeX](https://github.com/alext512/littlewood-polynomials/blob/v1.11.0/papers/remainder-rounding/remainder-rounding.tex) · [Checks](https://github.com/alext512/littlewood-polynomials/tree/v1.11.0/papers/remainder-rounding) · [Release v1.11.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.11.0)
+The [corrected checks](https://github.com/alext512/littlewood-polynomials/tree/v1.15.1/papers/remainder-rounding) count 2 per exterior `+--+` block in the second Taylor coefficient before flips. All 48 examples in Part C §6 retain exact order two.
+
+26 December 2026 · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.11.0/papers/remainder-rounding/remainder-rounding.pdf) · [Markdown](https://github.com/alext512/littlewood-polynomials/blob/v1.11.0/papers/remainder-rounding/remainder-rounding.md) · [TeX](https://github.com/alext512/littlewood-polynomials/blob/v1.11.0/papers/remainder-rounding/remainder-rounding.tex) · [Correction v1.15.1](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.15.1) · [Original release v1.11.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.11.0)
 
 ### [XIII. Arithmetic progression covers for Littlewood orders](https://github.com/alext512/littlewood-polynomials/blob/v1.12.0/papers/progression-covers/progression-covers.pdf)
 
