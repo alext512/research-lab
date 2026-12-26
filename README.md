@@ -62,7 +62,7 @@ Comparing gaps between occurrences of a short pattern reduces the logarithmic ex
 
 ## Combinatorial Number Theory
 
-The [Littlewood polynomials series](https://github.com/alext512/littlewood-polynomials/tree/v1.9.0) studies how to split consecutive integers into two sets with equal size, equal sums, equal sums of squares and so on. The [GitHub release v1.9.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.9.0) adds Paper X to the collection with its sources and checks. [A worked example](https://github.com/alext512/littlewood-polynomials/blob/v1.9.0/GUIDE.md) introduces the problem. The [Lean proof guide](https://github.com/alext512/littlewood-polynomials/blob/v1.9.0/lean/README.md) lists the statements checked for each paper. The original papers present the general asymptotic arguments in writing. The [companion to III](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4) disproves the Symmetry Conjecture in Lean.
+The [Littlewood polynomials series](https://github.com/alext512/littlewood-polynomials/tree/v1.10.0) studies how to split consecutive integers into two sets with equal size, equal sums, equal sums of squares and so on. The [GitHub release v1.10.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.10.0) adds Paper XI to the collection with its sources and checks. [A worked example](https://github.com/alext512/littlewood-polynomials/blob/v1.10.0/GUIDE.md) introduces the problem. The [Lean proof guide](https://github.com/alext512/littlewood-polynomials/blob/v1.10.0/lean/README.md) lists the statements checked for each paper. The original papers present the general asymptotic arguments in writing. The [companion to III](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4) disproves the Symmetry Conjecture in Lean.
 
 ### [I. High-order zeros of Littlewood polynomials at one](https://projectdiderot.com/papers/0d719b89-81f3-438d-890a-cab568874f9a)
 
@@ -139,6 +139,14 @@ Fix the exact power of two $T$ dividing the length $n$. For sufficiently large $
 These transitions occur beyond the logarithmic range of IX. For $15\mid n$ the paper gives further comparisons for orders $T-2,T-3,T-4$, leaving only polynomially many lengths undecided per order. At the even orders a cubic correction can change the decision at exponentially many lengths. There is no effective starting exponent. The written proof uses a finite period calculation. No Lean verification is claimed.
 
 26 December 2026 · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.9.0/papers/dyadic-thresholds/dyadic-thresholds.pdf) · [Markdown](https://github.com/alext512/littlewood-polynomials/blob/v1.9.0/papers/dyadic-thresholds/dyadic-thresholds.md) · [TeX](https://github.com/alext512/littlewood-polynomials/blob/v1.9.0/papers/dyadic-thresholds/dyadic-thresholds.tex) · [Checks](https://github.com/alext512/littlewood-polynomials/tree/v1.9.0/papers/dyadic-thresholds) · [Release v1.9.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.9.0)
+
+### [XI. Joint prime tests and maximum Littlewood orders](https://github.com/alext512/littlewood-polynomials/blob/v1.10.0/papers/joint-primes/joint-primes.pdf)
+
+A polynomial with consecutive signs and order at least $k$ at one must pass an integral test on its residue sums. For every fixed $d\ge2$ the paper gives infinitely many instances where $d$ primes are jointly essential. A passing word exists for any modulus in the indicated range that omits a selected prime. No one word passes all $d$ tests.
+
+For two close primes, a different progression gives exact maximum orders. Across four residue choices, at most $O(P)$ lengths remain undecided in the range of Theorem 5, where $P$ is the smaller prime. These results are eventual, with no prescribed symmetry. The written proofs include a finite computation at primes 19 and 23. Separate internal Lean proofs cover only the lower bounds for orders 111 and 113.
+
+26 December 2026 · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.10.0/papers/joint-primes/joint-primes.pdf) · [Markdown](https://github.com/alext512/littlewood-polynomials/blob/v1.10.0/papers/joint-primes/joint-primes.md) · [TeX](https://github.com/alext512/littlewood-polynomials/blob/v1.10.0/papers/joint-primes/joint-primes.tex) · [Checks](https://github.com/alext512/littlewood-polynomials/tree/v1.10.0/papers/joint-primes) · [Release v1.10.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.10.0)
 
 ## Publication practices
 
