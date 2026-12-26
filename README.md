@@ -62,7 +62,7 @@ Comparing gaps between occurrences of a short pattern reduces the logarithmic ex
 
 ## Combinatorial Number Theory
 
-The [Littlewood polynomials series](https://github.com/alext512/littlewood-polynomials/tree/v1.10.0) studies how to split consecutive integers into two sets with equal size, equal sums, equal sums of squares and so on. The [GitHub release v1.10.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.10.0) adds Paper XI to the collection with its sources and checks. [A worked example](https://github.com/alext512/littlewood-polynomials/blob/v1.10.0/GUIDE.md) introduces the problem. The [Lean proof guide](https://github.com/alext512/littlewood-polynomials/blob/v1.10.0/lean/README.md) lists the statements checked for each paper. The original papers present the general asymptotic arguments in writing. The [companion to III](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4) disproves the Symmetry Conjecture in Lean.
+The [Littlewood polynomials series](https://github.com/alext512/littlewood-polynomials/tree/v1.11.0) studies how to split consecutive integers into two sets with equal size, equal sums, equal sums of squares and so on. The [GitHub release v1.11.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.11.0) adds Paper XII to the collection with its sources and checks. [A worked example](https://github.com/alext512/littlewood-polynomials/blob/v1.11.0/GUIDE.md) introduces the problem. The [Lean proof guide](https://github.com/alext512/littlewood-polynomials/blob/v1.11.0/lean/README.md) lists the statements checked for each paper. The original papers present the general asymptotic arguments in writing. The [companion to III](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4) disproves the Symmetry Conjecture in Lean.
 
 ### [I. High-order zeros of Littlewood polynomials at one](https://projectdiderot.com/papers/0d719b89-81f3-438d-890a-cab568874f9a)
 
@@ -147,6 +147,14 @@ A polynomial with consecutive signs and order at least $k$ at one must pass an i
 For two close primes, a different progression gives exact maximum orders. Across four residue choices, at most $O(P)$ lengths remain undecided in the range of Theorem 5, where $P$ is the smaller prime. These results are eventual, with no prescribed symmetry. The written proofs include a finite computation at primes 19 and 23. Separate internal Lean proofs cover only the lower bounds for orders 111 and 113.
 
 26 December 2026 · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.10.0/papers/joint-primes/joint-primes.pdf) · [Markdown](https://github.com/alext512/littlewood-polynomials/blob/v1.10.0/papers/joint-primes/joint-primes.md) · [TeX](https://github.com/alext512/littlewood-polynomials/blob/v1.10.0/papers/joint-primes/joint-primes.tex) · [Checks](https://github.com/alext512/littlewood-polynomials/tree/v1.10.0/papers/joint-primes) · [Release v1.10.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.10.0)
+
+### [XII. From prescribed remainders to individual Littlewood signs](https://github.com/alext512/littlewood-polynomials/blob/v1.11.0/papers/remainder-rounding/remainder-rounding.pdf)
+
+An odd integral lift and a real lift with a specified margin suffice for exact order on a list of prime powers and selected products of powers of two distinct primes. Deleting a fixed mixed order can obstruct a prescribed class even at a feasible length.
+
+A constructive argument gives individual signs with separate length costs for the elementary lower bound and an auxiliary polynomial. One short input per order gives polynomial query cost near that bound. The uniform alternative costs more. The paper gives written proofs and five finite checks.
+
+26 December 2026 · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.11.0/papers/remainder-rounding/remainder-rounding.pdf) · [Markdown](https://github.com/alext512/littlewood-polynomials/blob/v1.11.0/papers/remainder-rounding/remainder-rounding.md) · [TeX](https://github.com/alext512/littlewood-polynomials/blob/v1.11.0/papers/remainder-rounding/remainder-rounding.tex) · [Checks](https://github.com/alext512/littlewood-polynomials/tree/v1.11.0/papers/remainder-rounding) · [Release v1.11.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.11.0)
 
 ## Publication practices
 
