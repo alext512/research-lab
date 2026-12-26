@@ -62,7 +62,7 @@ Comparing gaps between occurrences of a short pattern reduces the logarithmic ex
 
 ## Combinatorial Number Theory
 
-The [Littlewood polynomials series](https://github.com/alext512/littlewood-polynomials/tree/v1.14.0) studies how to split consecutive integers into two sets with equal size, equal sums, equal sums of squares and so on. The [GitHub release v1.14.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.14.0) adds Paper XV to the collection with its sources and checks. [A worked example](https://github.com/alext512/littlewood-polynomials/blob/v1.14.0/GUIDE.md) introduces the problem. The [Lean proof guide](https://github.com/alext512/littlewood-polynomials/blob/v1.14.0/lean/README.md) lists the statements checked for each paper. The original papers present the general asymptotic arguments in writing. The [companion to III](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4) disproves the Symmetry Conjecture in Lean.
+The [Littlewood polynomials series](https://github.com/alext512/littlewood-polynomials/tree/v1.15.0) studies how to split consecutive integers into two sets with equal size, equal sums, equal sums of squares and so on. The [GitHub release v1.15.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.15.0) adds Paper XVI to the collection with its sources and checks. [A worked example](https://github.com/alext512/littlewood-polynomials/blob/v1.15.0/GUIDE.md) introduces the problem. The [Lean proof guide](https://github.com/alext512/littlewood-polynomials/blob/v1.15.0/lean/README.md) lists the statements checked for each paper. The original papers present the general asymptotic arguments in writing. The [companion to III](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4) disproves the Symmetry Conjecture in Lean.
 
 ### [I. High-order zeros of Littlewood polynomials at one](https://projectdiderot.com/papers/0d719b89-81f3-438d-890a-cab568874f9a)
 
@@ -181,6 +181,16 @@ Fix an integer $C\ge1$. For sufficiently large $k$ and $\log X\ge\frac12\sqrt{k\
 Efficient construction uses a successful integer input and a short relation common to the order. The search for these inputs can be expensive. Written proofs and seven finite checks.
 
 26 December 2026 · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.14.0/papers/short-sign-records/short-sign-records.pdf) · [Markdown](https://github.com/alext512/littlewood-polynomials/blob/v1.14.0/papers/short-sign-records/short-sign-records.md) · [TeX](https://github.com/alext512/littlewood-polynomials/blob/v1.14.0/papers/short-sign-records/short-sign-records.tex) · [Checks](https://github.com/alext512/littlewood-polynomials/tree/v1.14.0/papers/short-sign-records) · [Release v1.14.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.14.0)
+
+### [XVI. Progression witnesses at every feasible Littlewood order](https://github.com/alext512/littlewood-polynomials/blob/v1.15.0/papers/progression-words/progression-words.pdf)
+
+Suppose a Littlewood polynomial of length $n$ has order at least $k\ge1$ at one. Some such polynomial has constant signs on the parts of a partition into $O(n^{1-c})$ arithmetic progressions. A grouped description specifies all the signs in $O(n^{1-c})$ bits and can be verified in the same bit bound after reading the request. The guarantee covers every feasible length, including the possible exceptions in the band estimate of XV. The saving is asymptotic and can be tiny, with $c=2^{-1500}/10$.
+
+One may ask for exact order, prescribe either reflection or forbid both, and fix signs at up to $P(\lceil\log_2(2n)\rceil)$ sites for any fixed polynomial $P$. The bound improves to $n^{o(1)}$ if the number $Z$ of solutions satisfies $\ln Z=n^{1-o(1)}$.
+
+Even at a positive maximum order, one word has such a witness. Checking the word proves attainment. The proof gives no comparable search bound. Excluding solutions or establishing maximality requires separate evidence. Written proofs and five finite checks.
+
+26 December 2026 · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.15.0/papers/progression-words/progression-words.pdf) · [Markdown](https://github.com/alext512/littlewood-polynomials/blob/v1.15.0/papers/progression-words/progression-words.md) · [TeX](https://github.com/alext512/littlewood-polynomials/blob/v1.15.0/papers/progression-words/progression-words.tex) · [Checks](https://github.com/alext512/littlewood-polynomials/tree/v1.15.0/papers/progression-words) · [Release v1.15.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.15.0)
 
 ## Publication practices
 
