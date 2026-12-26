@@ -62,7 +62,7 @@ Comparing gaps between occurrences of a short pattern reduces the logarithmic ex
 
 ## Combinatorial Number Theory
 
-The [Littlewood polynomials series](https://github.com/alext512/littlewood-polynomials/tree/v1.11.0) studies how to split consecutive integers into two sets with equal size, equal sums, equal sums of squares and so on. The [GitHub release v1.11.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.11.0) adds Paper XII to the collection with its sources and checks. [A worked example](https://github.com/alext512/littlewood-polynomials/blob/v1.11.0/GUIDE.md) introduces the problem. The [Lean proof guide](https://github.com/alext512/littlewood-polynomials/blob/v1.11.0/lean/README.md) lists the statements checked for each paper. The original papers present the general asymptotic arguments in writing. The [companion to III](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4) disproves the Symmetry Conjecture in Lean.
+The [Littlewood polynomials series](https://github.com/alext512/littlewood-polynomials/tree/v1.12.0) studies how to split consecutive integers into two sets with equal size, equal sums, equal sums of squares and so on. The [GitHub release v1.12.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.12.0) adds Paper XIII to the collection with its sources and checks. [A worked example](https://github.com/alext512/littlewood-polynomials/blob/v1.12.0/GUIDE.md) introduces the problem. The [Lean proof guide](https://github.com/alext512/littlewood-polynomials/blob/v1.12.0/lean/README.md) lists the statements checked for each paper. The original papers present the general asymptotic arguments in writing. The [companion to III](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4) disproves the Symmetry Conjecture in Lean.
 
 ### [I. High-order zeros of Littlewood polynomials at one](https://projectdiderot.com/papers/0d719b89-81f3-438d-890a-cab568874f9a)
 
@@ -155,6 +155,14 @@ An odd integral lift and a real lift with a specified margin suffice for exact o
 A constructive argument gives individual signs with separate length costs for the elementary lower bound and an auxiliary polynomial. One short input per order gives polynomial query cost near that bound. The uniform alternative costs more. The paper gives written proofs and five finite checks.
 
 26 December 2026 · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.11.0/papers/remainder-rounding/remainder-rounding.pdf) · [Markdown](https://github.com/alext512/littlewood-polynomials/blob/v1.11.0/papers/remainder-rounding/remainder-rounding.md) · [TeX](https://github.com/alext512/littlewood-polynomials/blob/v1.11.0/papers/remainder-rounding/remainder-rounding.tex) · [Checks](https://github.com/alext512/littlewood-polynomials/tree/v1.11.0/papers/remainder-rounding) · [Release v1.11.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.11.0)
+
+### [XIII. Arithmetic progression covers for Littlewood orders](https://github.com/alext512/littlewood-polynomials/blob/v1.12.0/papers/progression-covers/progression-covers.pdf)
+
+A fixed order determines a set of feasible lengths. With prescribed reflection, the minimum number of arithmetic progressions covering exactly this set has upper limiting exponent $0.23811819\ldots$ in the least unrestricted length. For infinite rays with at most two step sizes it is $2-\sqrt2$. Through a length cutoff $H$, the sharp upper limiting exponent in $H$ is $1/8$ for prescribed reflection.
+
+Paper VI counts possible test disagreements. Here the exact covers count the answers themselves. Separate algorithms compute partial tables for the six order and symmetry choices, with explicit bounds on cost and undecided lengths. There is no effective onset. The proofs are written, with nine finite checks.
+
+26 December 2026 · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.12.0/papers/progression-covers/progression-covers.pdf) · [Markdown](https://github.com/alext512/littlewood-polynomials/blob/v1.12.0/papers/progression-covers/progression-covers.md) · [TeX](https://github.com/alext512/littlewood-polynomials/blob/v1.12.0/papers/progression-covers/progression-covers.tex) · [Checks](https://github.com/alext512/littlewood-polynomials/tree/v1.12.0/papers/progression-covers) · [Release v1.12.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.12.0)
 
 ## Publication practices
 
