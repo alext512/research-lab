@@ -62,7 +62,7 @@ Comparing gaps between occurrences of a short pattern reduces the logarithmic ex
 
 ## Combinatorial Number Theory
 
-The [Littlewood polynomials series](https://github.com/alext512/littlewood-polynomials/tree/v1.8.1) studies how to split consecutive integers into two sets with equal size, equal sums, equal sums of squares and so on. The [GitHub release v1.8.1](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.8.1) collects the ten texts with their sources and checks. [A worked example](https://github.com/alext512/littlewood-polynomials/blob/v1.8.1/GUIDE.md) introduces the problem. The [Lean proof guide](https://github.com/alext512/littlewood-polynomials/blob/v1.8.1/lean/README.md) lists the statements checked for each paper. The original papers present the general asymptotic arguments in writing. The [companion to III](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4) disproves the Symmetry Conjecture in Lean.
+The [Littlewood polynomials series](https://github.com/alext512/littlewood-polynomials/tree/v1.9.0) studies how to split consecutive integers into two sets with equal size, equal sums, equal sums of squares and so on. The [GitHub release v1.9.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.9.0) adds Paper X to the collection with its sources and checks. [A worked example](https://github.com/alext512/littlewood-polynomials/blob/v1.9.0/GUIDE.md) introduces the problem. The [Lean proof guide](https://github.com/alext512/littlewood-polynomials/blob/v1.9.0/lean/README.md) lists the statements checked for each paper. The original papers present the general asymptotic arguments in writing. The [companion to III](https://projectdiderot.com/papers/ce42b40a-e657-4cda-a311-08076bc832f4) disproves the Symmetry Conjecture in Lean.
 
 ### [I. High-order zeros of Littlewood polynomials at one](https://projectdiderot.com/papers/0d719b89-81f3-438d-890a-cab568874f9a)
 
@@ -131,6 +131,14 @@ For all sufficiently large $n$ and $1\le k\le\lfloor\log_2 n\rfloor$, the order 
 In this range Paper IX resolves the uncertainty of Paper VI. Paper VIII gives general criteria for arbitrary orders. Positive certificates can be checked in time polynomial in the binary input length. The proof gives no effective starting length or comparable bound for finding a certificate or certifying absence. The proofs use finite computations. No Lean verification of IX is claimed.
 
 22 December 2026 · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.8.1/papers/binary-range/binary-range.pdf) · [Markdown](https://github.com/alext512/littlewood-polynomials/blob/v1.8.1/papers/binary-range/binary-range.md) · [TeX](https://github.com/alext512/littlewood-polynomials/blob/v1.8.1/papers/binary-range/binary-range.tex) · [Checks](https://github.com/alext512/littlewood-polynomials/tree/v1.8.1/papers/binary-range) · [Release v1.8.1](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.8.1)
+
+### [X. Littlewood orders just below the binary bound](https://github.com/alext512/littlewood-polynomials/blob/v1.9.0/papers/dyadic-thresholds/dyadic-thresholds.pdf)
+
+Fix the exact power of two $T$ dividing the length $n$. For sufficiently large $T$, the first length in this class admitting order $T-3$ is the first multiple of $765765$ in the class at or above an explicit sum. The answer holds for exact order and order at least that requested, with arbitrary signs, prescribed reflection or neither reflection.
+
+These transitions occur beyond the logarithmic range of IX. For $15\mid n$ the paper gives further comparisons for orders $T-2,T-3,T-4$, leaving only polynomially many lengths undecided per order. At the even orders a cubic correction can change the decision at exponentially many lengths. There is no effective starting exponent. The written proof uses a finite period calculation. No Lean verification is claimed.
+
+26 December 2026 · [PDF](https://github.com/alext512/littlewood-polynomials/blob/v1.9.0/papers/dyadic-thresholds/dyadic-thresholds.pdf) · [Markdown](https://github.com/alext512/littlewood-polynomials/blob/v1.9.0/papers/dyadic-thresholds/dyadic-thresholds.md) · [TeX](https://github.com/alext512/littlewood-polynomials/blob/v1.9.0/papers/dyadic-thresholds/dyadic-thresholds.tex) · [Checks](https://github.com/alext512/littlewood-polynomials/tree/v1.9.0/papers/dyadic-thresholds) · [Release v1.9.0](https://github.com/alext512/littlewood-polynomials/releases/tag/v1.9.0)
 
 ## Publication practices
 
