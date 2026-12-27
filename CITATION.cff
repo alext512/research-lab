@@ -213,10 +213,10 @@ references:
       - name: "OpenAI Codex"
     year: 2026
     month: 12
-    date-released: "2026-12-26"
-    version: "1"
-    url: "https://github.com/alext512/littlewood-polynomials/blob/v1.11.0/papers/remainder-rounding/remainder-rounding.pdf"
-    notes: "Littlewood polynomials, GitHub release v1.11.0. Version 1. Littlewood polynomials XII. Written proofs and reproducible finite computations."
+    date-released: "2026-12-27"
+    version: "2"
+    url: "https://github.com/alext512/littlewood-polynomials/blob/v1.17.0/papers/remainder-rounding/remainder-rounding.pdf"
+    notes: "Littlewood polynomials, GitHub release v1.17.0. Version 2. Littlewood polynomials XII. Lean 4 proofs and five finite checks. First edition at v1.11.0."
   - type: generic
     title: "Arithmetic progression covers for Littlewood orders"
     authors:
